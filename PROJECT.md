@@ -44,7 +44,7 @@ selection, and cluster rollout safety belong to downstream infrastructure.
 - `devmapper-pool-init` implements boot-time pool creation and reboot behavior.
 - `.github/workflows/build.yml` publishes the GHCR extension image on main/tag
   pushes.
-- `.doctrine/project.json` is the machine-readable project manifest.
+-  is the machine-readable project manifest.
 
 ## Delivery
 
@@ -53,4 +53,4 @@ admission is not yet declared in this repository. Production proof for behavior
 changes must include build evidence, image readback, and Talos boot/runtime
 evidence on an affected node or rehearsal environment.
 
-The authoritative control-plane record is `.doctrine/project.json`.
+The authoritative control-plane record is .
